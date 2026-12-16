@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232136-65D5-NoUnitaryPerfectNumberExceeds87360",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1b0dcc66e785006aa877b38e7fbcaa40d55b8b472951eebc52afede91a79b443",
+      "source": {
+        "revision": "abba5367c97046f56949599673ae129b396534b0",
+        "path": "README.md",
+        "sha256": "a960d2184ee9f2cb180ea70cb6efbf1dc72a56ef278e5c87598ad6dfb9329c97",
+        "authors": [
+          "M. V. Subbarao",
+          "L. J. Warren"
+        ],
+        "locator": "Section 1, page 147, second paragraph, where the authors suggest that there is no unitary perfect number larger than 87,360.",
+        "prior_credit": "Subbarao and Warren suggested the bound in 1966. Wall reported a larger unitary perfect number in 1969 and established it as the fifth in his 1975 paper."
+      },
+      "reading": {
+        "en": {
+          "statement": "Subbarao and Warren conjectured that every positive unitary perfect number is at most $87360$. Wall later gave the counterexample $146361946186458562560000$.",
+          "title": "Subbarao and Warren’s conjectured upper bound for unitary perfect numbers",
+          "value": "This target records the original numerical bound and admits formal verification of Wall’s counterexample."
+        },
+        "zh": {
+          "statement": "Subbarao 与 Warren 猜想每个正酉完全数都不超过 $87360$。Wall 后来给出了反例 $146361946186458562560000$。",
+          "title": "Subbarao 与 Warren 对酉完全数上界的猜想",
+          "value": "这一命题保留原猜想的具体上界，可以形式化核验 Wall 给出的反例。"
+        }
+      }
+    }
+  }
 }
